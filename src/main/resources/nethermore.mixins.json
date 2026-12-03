@@ -6,6 +6,7 @@
     "ClimateMixin",
     "LevelChunkSectionMixin",
     "LivingEntityMixin",
+    "MosaicBiomeSourceMixin",
     "NMBiomeSourceNoiseMixin",
     "NMBlockBehaviourPropertiesMixin",
     "NMItemMixin",

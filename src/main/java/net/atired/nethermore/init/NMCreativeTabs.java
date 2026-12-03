@@ -68,6 +68,7 @@ public class NMCreativeTabs {
                         output.accept(NMBlockInit.SOUL_CRYSTAL_BLOCK);
                         output.accept(NMBlockInit.SOUL_LINING_BLOCK);
                         output.accept(NMBlockInit.SILL_SHROOM_BLOCK);
+                        output.accept(NMBlockInit.SILL_SHROOM_INNER_BLOCK);
                         output.accept(NMBlockInit.CREEPING_IV);
                         output.accept(NMItemInit.CREEPING_IV_CHERRY);
                         output.accept(NMBlockInit.BILESTONE);

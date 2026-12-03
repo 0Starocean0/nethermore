@@ -81,6 +81,7 @@ configurations {
 
 dependencies {
     implementation "maven.modrinth:iGEl6Crx:EAjbdreT"
+    implementation "maven.modrinth:6YTvv3aI:d2JaQ362"
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
